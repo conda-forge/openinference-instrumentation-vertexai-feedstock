@@ -36,7 +36,9 @@ tests:
       imports:
         - openinference.instrumentation.vertexai
       pip_check: true
-      python_version: ${{ python_min }}
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: OpenInference VertexAI Instrumentation
@@ -48,3 +50,4 @@ extra:
   recipe-maintainers:
     - RogerHYang
     - jsmolic
+    - mikeldking
