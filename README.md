@@ -189,4 +189,5 @@ Feedstock Maintainers
 
 * [@RogerHYang](https://github.com/RogerHYang/)
 * [@jsmolic](https://github.com/jsmolic/)
+* [@mikeldking](https://github.com/mikeldking/)
 
