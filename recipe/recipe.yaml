@@ -1,8 +1,8 @@
 schema_version: 1
 
 context:
-  version: "0.1.40"
-  build_number: "0"
+  version: "0.1.41"
+  build_number: 0
 
 package:
   name: openinference-instrumentation-vertexai
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/o/openinference-instrumentation-vertexai/openinference_instrumentation_vertexai-${{ version }}.tar.gz
-  sha256: 3fea61ffd94060f394b510bbea77a167631c05a81fb61bbe5f173a660d248a8b
+  sha256: 9e42f2152f09b484f47ed627d62572bf18912a8325a155a9118271b0311c3df9
 
 build:
   number: 0
